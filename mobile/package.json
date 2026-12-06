@@ -1,0 +1,41 @@
+{
+  "name": "vredi-mobile",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-masked-view/masked-view": "^0.3.2",
+    "base64-js": "^1.5.1",
+    "expo": "~57.0.24",
+    "expo-blur": "~57.0.3",
+    "expo-camera": "~57.0.5",
+    "expo-file-system": "~57.0.7",
+    "expo-glass-effect": "~57.0.3",
+    "expo-image-manipulator": "~57.0.19",
+    "expo-image-picker": "~57.0.19",
+    "expo-location": "~57.0.19",
+    "expo-status-bar": "~57.0.1",
+    "jpeg-js": "^0.4.4",
+    "react": "19.2.3",
+    "react-native": "0.86.3",
+    "react-native-maps": "1.27.2",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-svg": "15.15.4"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.2",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "android": "node scripts/start.mjs --android",
+    "ios": "node scripts/start.mjs --ios",
+    "typecheck": "tsc --noEmit",
+    "test:camera": "node --experimental-strip-types --test tests/*.test.mjs",
+    "export:native": "expo export --platform ios --platform android"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

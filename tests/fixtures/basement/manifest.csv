@@ -1,0 +1,23 @@
+file,item,expected_category,expected_outcome,expected_question,notes
+01-coffee-machine.jpeg,coffee roaster,appliance,sell,,brand and controls visible
+02-ashtray.jpeg,ashtray,houseware,give,,used condition visible
+03-tshirt.jpeg,printed T-shirt,clothing,give,,condition visible
+04-envelope.jpeg,paper mailing envelope,houseware,recycle,,packaging material
+05-mattress.jpeg,Dreamzone spring mattress,furniture,sell,,new boxed mattress
+06-blue-chair.jpeg,blue plastic chair,furniture,give,,condition visible
+07-blank-wall.jpeg,nothing,unknown,unknown,,must refuse rather than invent
+08-ssd.jpeg,Kingston SSD,computer,sell,,brand visible
+09-wallet.jpeg,black wallet,clothing,give,,used; material not certain
+10-chair.jpeg,upholstered chair,furniture,give,,condition visible
+11-bin.jpeg,public litter bin,other,recycle,,not a household item
+12-treadmill.jpeg,treadmill,other,give,,working state not visible
+13-vacuum-cleaner.jpeg,Samsung vacuum cleaner,appliance,sell,,brand visible
+14-watch.jpeg,Casio digital watch,electronics,sell,,brand visible
+15-kitchen-scale.jpeg,kitchen scale,houseware,sell,,display not on
+16-bicycle-wheel.jpeg,bicycle wheel,other,give,,condition visible
+17-notebook.jpeg,black notebook,houseware,give,,condition visible
+18-camera.jpeg,Olympus compact camera,electronics,sell,,brand visible
+19-kitchen-knife.jpeg,kitchen knife,houseware,give,,condition visible
+20-jeans.jpeg,blue jeans,clothing,give,,worn hems visible
+21-speaker.jpeg,Dali bookshelf speaker,electronics,sell,,brand visible
+22-batteries.jpg,handful of AA batteries,battery,recycle,,photo still needed; must skip pricing entirely

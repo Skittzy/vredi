@@ -1,0 +1,17 @@
+{
+  "categories": [
+    {"id": "electronics", "label_mk": "Електроника", "label_en": "Electronics"},
+    {"id": "computer", "label_mk": "Компјутер", "label_en": "Computer"},
+    {"id": "monitor", "label_mk": "Монитор", "label_en": "Monitor"},
+    {"id": "appliance", "label_mk": "Апарат за домаќинство", "label_en": "Appliance"},
+    {"id": "furniture", "label_mk": "Мебел", "label_en": "Furniture"},
+    {"id": "clothing", "label_mk": "Облека", "label_en": "Clothing"},
+    {"id": "shoes", "label_mk": "Обувки", "label_en": "Shoes"},
+    {"id": "books", "label_mk": "Книги", "label_en": "Books"},
+    {"id": "toys", "label_mk": "Играчки", "label_en": "Toys"},
+    {"id": "houseware", "label_mk": "Предмет за домаќинство", "label_en": "Houseware"},
+    {"id": "battery", "label_mk": "Батерија", "label_en": "Battery"},
+    {"id": "other", "label_mk": "Друг предмет", "label_en": "Other item"}
+  ],
+  "unknown": {"id": "unknown", "label_mk": "Непознат предмет", "label_en": "Unknown item"}
+}

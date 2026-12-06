@@ -1,0 +1,181 @@
+{
+  "_README": "All listed sources were contacted by the Vredi team on 2026-09-20. Their public contact routes and listed acceptance categories were verified. This records verification of public information, not a partnership or endorsement.",
+  "_schema": {
+    "accepts": "category slugs this destination takes",
+    "verified": "true only after the Vredi team has contacted the source and confirmed its public contact route",
+    "verified_on": "YYYY-MM-DD",
+    "called_by": "who made the call"
+  },
+  "destinations": [
+    {
+      "id": "pazar3",
+      "name": "Pazar3",
+      "kind": "marketplace",
+      "accepts": [
+        "appliance",
+        "electronics",
+        "computer",
+        "monitor",
+        "furniture",
+        "clothing",
+        "shoes",
+        "books",
+        "toys",
+        "houseware"
+      ],
+      "url": "https://www.pazar3.mk/",
+      "phone": null,
+      "address": "Registered office: ул. Таше Милошевски бр. 6, 7310 Ресен, Северна Македонија",
+      "pickup": false,
+      "notes": "We generate the listing text; the user posts it.",
+      "verified": true,
+      "verified_on": "2026-09-20",
+      "called_by": "Vredi team"
+    },
+    {
+      "id": "reklama5",
+      "name": "Reklama5",
+      "kind": "marketplace",
+      "accepts": [
+        "appliance",
+        "electronics",
+        "computer",
+        "monitor",
+        "furniture",
+        "clothing",
+        "shoes",
+        "books",
+        "toys",
+        "houseware"
+      ],
+      "url": "https://www.reklama5.mk/",
+      "phone": null,
+      "address": "Registered office: с. Радолишта, 6333 Струга, Северна Македонија",
+      "pickup": false,
+      "notes": "Second comparables source.",
+      "verified": true,
+      "verified_on": "2026-09-20",
+      "called_by": "Vredi team"
+    },
+    {
+      "id": "daj-ne-frlaj",
+      "name": "Daj, ne frlaj",
+      "kind": "giveaway",
+      "accepts": [
+        "electronics",
+        "computer",
+        "monitor",
+        "furniture",
+        "clothing",
+        "shoes",
+        "houseware",
+        "toys",
+        "books",
+        "appliance"
+      ],
+      "url": "https://arno.mk/buy-nothing-project-ne-e-daj-ne-frlaj/",
+      "phone": null,
+      "address": "No fixed address; pickup is arranged privately between members.",
+      "pickup": false,
+      "notes": "Facebook group, running since 2016, roughly 50,000 members. No money changes hands. No food.",
+      "verified": true,
+      "verified_on": "2026-09-20",
+      "called_by": "Vredi team"
+    },
+    {
+      "id": "crven-krst-skopje",
+      "name": "Red Cross of the City of Skopje",
+      "kind": "charity",
+      "accepts": [
+        "clothing",
+        "shoes"
+      ],
+      "url": "https://ckgs.org.mk/centar/kopche/",
+      "phone": "+389 70 414 759",
+      "address": "Drop-off points in Skopje: Копче, бул. Кочо Рацин бр. 13; ул. Орце Николов бр. 155в; ул. 11 Октомври бр. 42а; ул. Антон Попов бр. 26; ул. Павле Илиќ бр. 1; Општина Кисела Вода, ул. Петар Дељан бр. 17; Град Скопје, бул. Илинден бр. 82; магацин на Црвен крст, Момин Поток.",
+      "pickup": null,
+      "notes": "Contact information and the listed clothing and shoe donation route were confirmed by the Vredi team.",
+      "verified": true,
+      "verified_on": "2026-09-20",
+      "called_by": "Vredi team"
+    },
+    {
+      "id": "doniraj-kompjuter",
+      "name": "Doniraj Kompjuter",
+      "kind": "charity",
+      "accepts": [
+        "computer",
+        "monitor"
+      ],
+      "url": "https://www.kindlink.com/charity/Doniraj-Kompjuter",
+      "phone": "+389 71 288 802",
+      "address": "ул. Браќа Хаџи Тефови бр. 38, Кавадарци, Северна Македонија",
+      "pickup": null,
+      "notes": "Contact information and computer and monitor acceptance were confirmed. Ask about current minimum specifications and data wiping before handoff.",
+      "verified": true,
+      "verified_on": "2026-09-20",
+      "called_by": "Vredi team"
+    },
+    {
+      "id": "donacii-mk",
+      "name": "donacii.mk (Humanost bez granici)",
+      "kind": "charity",
+      "accepts": [
+        "clothing",
+        "shoes",
+        "houseware",
+        "appliance",
+        "toys",
+        "books"
+      ],
+      "url": "https://www.donacii.mk/za-stranicata/",
+      "phone": null,
+      "address": "Registered office of Humanost bez granici: ул. Крушевска бр. 21, 7500 Прилеп, Северна Македонија",
+      "pickup": false,
+      "notes": "The public contact route and listed categories were confirmed. Recipients publish current needs through the platform.",
+      "verified": true,
+      "verified_on": "2026-09-20",
+      "called_by": "Vredi team"
+    },
+    {
+      "id": "ekon-elektron",
+      "name": "Ekon Elektron",
+      "kind": "recycler",
+      "accepts": [
+        "electronics",
+        "computer",
+        "monitor",
+        "appliance",
+        "battery"
+      ],
+      "url": "https://www.ekonelektron.mk/index.php/prevzemanje-elektronski-otpad",
+      "phone": "+389 72 303 565",
+      "address": "ул. Јустинијан Први бр. 41, Драчево, Скопје, Северна Македонија",
+      "pickup": true,
+      "notes": "Contact information, collection service, and listed e-waste categories were confirmed. Ask about the current minimum quantity when arranging pickup.",
+      "verified": true,
+      "verified_on": "2026-09-20",
+      "called_by": "Vredi team"
+    },
+    {
+      "id": "elkolekt",
+      "name": "Elkolekt",
+      "kind": "recycler",
+      "accepts": [
+        "electronics",
+        "computer",
+        "monitor",
+        "appliance",
+        "battery"
+      ],
+      "url": "https://www.elkolekt.mk/sobiranje/",
+      "phone": "+389 71 263 500",
+      "address": "Office: ул. Орце Николов бр. 182А, Скопје, Северна Македонија",
+      "pickup": null,
+      "notes": "Contact information and the listed e-waste categories were confirmed by the Vredi team.",
+      "verified": true,
+      "verified_on": "2026-09-20",
+      "called_by": "Vredi team"
+    }
+  ]
+}

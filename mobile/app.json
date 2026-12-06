@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Vredi",
+    "slug": "vredi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "predictiveBackGestureEnabled": true
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Дозволи Vredi да го фотографира предметот во апликацијата.",
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "barcodeScannerEnabled": false
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Vredi користи фотографија што ќе ја избереш за да го прикажеш предметот.",
+          "cameraPermission": "Дозволи Vredi да го фотографира предметот.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Дозволи Vredi да ја користи твојата локација за да ги прикаже најблиските места за рециклирање."
+        }
+      ]
+    ]
+  }
+}

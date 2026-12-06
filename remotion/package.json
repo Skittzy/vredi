@@ -1,0 +1,23 @@
+{
+  "name": "vredi-demo-video",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Remotion demo video for Vredi",
+  "scripts": {
+    "voiceover": "uv run --python 3.12 --with edge-tts python scripts/generate_voiceovers.py",
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts VrediDemo out/Vredi-demo.mp4",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.527",
+    "@remotion/google-fonts": "4.0.527",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.527"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "typescript": "^5.9.0"
+  }
+}

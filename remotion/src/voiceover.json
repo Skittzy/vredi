@@ -1,0 +1,14 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "scenes": [
+    { "id": "hook", "act": "hook", "text": "A watch in a drawer. Chairs in the basement. Is it worth something... or just in the way?" },
+    { "id": "problem", "act": "problem", "text": "When we asked people in Skopje, we heard two things. \"I don't want to throw it away, but I don't know what to do with it.\" And: \"I just haven't had the time.\" So things sit there... or end up in the bin." },
+    { "id": "turn", "act": "turn", "text": "Meet Vredi. One photo, and a clear next step: sell it, give it away, or recycle it." },
+    { "id": "snap", "act": "journey", "text": "Point your camera at the item, and tap the one you mean. Vredi looks at that object, not the clutter around it." },
+    { "id": "ask", "act": "journey", "text": "Not sure of the exact model? It doesn't guess. It shows sourced candidates and asks you to confirm, at most twice. And \"I don't know\" is a valid answer." },
+    { "id": "price", "act": "journey", "text": "Then it checks real listings from Pazar3 and Reklama5, and throws out the ones that don't match. You always see where the price came from, and when the evidence is thin, it says so." },
+    { "id": "route", "act": "journey", "text": "Not worth selling? Vredi points you to a local destination we verified by phone, or the nearest recycling point. And every check is saved on your phone." },
+    { "id": "closing", "act": "resolution", "text": "Identity checks. Validated listings. Explicit rules, not a single guess. Don't throw it away. See what it's worth." }
+  ]
+}
