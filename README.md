@@ -10,6 +10,10 @@ coverage, with recommendation failures and limitations reported rather than hidd
 
 For concrete watch, bottle, donation and failure examples, read the [scenario guide](docs/scenarios.md). It separates expected behavior from recorded tests.
 
+## Demo Video
+
+
+
 ## What it does
 
 Vredi combines AI photo identification, validated marketplace asking prices, labelled AI valuation fallbacks, and local reuse/recycling information:
