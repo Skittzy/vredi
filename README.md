@@ -4,6 +4,8 @@
 
 https://github.com/user-attachments/assets/506455f0-a4a5-4faa-b41e-015fe5ec375f
 
+## About
+
 **Photograph an unused household item and explore its next step: sell it, give it away, or recycle it.**
 
 Built for the AI Student Hackathon at AI Tech Summit “Filip Avramchev” 2026, Skopje. The active app is **React Native with Expo**, backed by a Python/FastAPI API. The earlier browser prototype remains in `web/`.
